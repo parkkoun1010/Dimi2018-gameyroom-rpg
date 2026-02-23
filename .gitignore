@@ -1,0 +1,17 @@
+# Visual Studio 관련 임시 파일 및 설정
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# 빌드 결과물
+*.exe
+*.obj
+*.pdb
+*.user
+*.aps
+*.ncb
+*.suo
+*.tlog
+*.lastbuildstate
